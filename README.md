@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Driven Learning Platform (SaaS)
 
 **Live Demo:** [http://ai-powered-video-platform.netlify.app/](http://ai-powered-video-platform.netlify.app/)
@@ -59,3 +60,6 @@ Contributions are welcome! Please fork the repository and submit a pull request.
 ---
 
 Developed as a SaaS application to enhance learning accessibility through AI-driven tools.
+=======
+# AI-Driven-Learning-Platform
+>>>>>>> 25ecb92a6ef89a7219d359afda92e3a147aec191
